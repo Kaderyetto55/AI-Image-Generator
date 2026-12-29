@@ -1,5 +1,7 @@
 # AI Image Generator
 
+> **Credit:** this is built on [ansh/template-2](https://github.com/ansh/template-2) by Ansh Nanda. 27 of the first 28 commits here are Ansh's work, and so is the foundation of the app. My part is one commit: the image generation route, the page that shows the images, and this README. The template has no license file here, so ask its author before reusing that code.
+
 A modern, user-friendly application that generates AI-powered images using FAL.ai's powerful image generation models. Built with Next.js 14, TypeScript, and Tailwind CSS.
 
 ## Features
@@ -188,3 +190,5 @@ Potential improvements:
 - Gallery view
 - User accounts
 - Favorite/Save functionality
+
+Image generation page and route by Abdoul Kader Camara, on a template by Ansh Nanda
